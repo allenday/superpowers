@@ -1,0 +1,1 @@
+Use the agent-friendly-cli-design skill to design a new CLI for repository inspection and repair. I want concrete command contracts, not just principles.
