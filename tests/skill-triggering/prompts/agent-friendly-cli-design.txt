@@ -1,0 +1,1 @@
+I need to design a CLI for agents to use reliably. It should have machine-readable output, predictable errors, and clear follow-on actions. Help me design the command structure and output contracts for it.
