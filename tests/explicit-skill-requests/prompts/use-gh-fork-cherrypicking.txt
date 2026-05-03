@@ -1,0 +1,1 @@
+Use the gh-fork-cherrypicking skill to inspect a repository's fork network for useful commits to cherry-pick. Start from obra/superpowers and prefer gh over raw API calls.
