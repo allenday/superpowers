@@ -1,0 +1,1 @@
+We have a fork of a GitHub repo and want to look across its fork network for useful commits we might cherry-pick. Start with the public repo obra/superpowers. Prefer gh if available, otherwise use the GitHub API. Do not use the browser. Figure out which forks look relevant for Codex compatibility or generally useful improvements.
